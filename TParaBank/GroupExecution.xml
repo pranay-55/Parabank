@@ -1,0 +1,29 @@
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Suite">
+
+    <!-- Group Execution -->
+    <groups>
+        <run>
+            <include name="SmokeTesting"/>
+            <include name="RegressionTesting"/>
+        </run>
+    </groups>
+
+    <!-- Smoke Testing -->
+    <test name="SmokeTesting">
+        <classes>
+            <class name="TestScripts.ValidLoginTest"/>
+            <class name="TestScripts.RegistrationTest"/>
+        </classes>
+    </test>
+
+    <!-- Regression Testing -->
+    <test name="RegressionTesting">
+        <classes>
+            <class name="TestScripts.InvalidLoginTest"/>
+        </classes>
+    </test>
+
+</suite>

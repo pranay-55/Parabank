@@ -1,0 +1,6 @@
+browser chrome
+url https://parabank.parasoft.com/parabank/index.htm
+username  john
+password demo
+invalidusername admin
+invalidpassword admin
